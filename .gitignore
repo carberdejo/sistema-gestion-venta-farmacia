@@ -1,0 +1,22 @@
+# --- Build / Maven
+target/
+*.class
+*.log
+
+# --- Eclipse / Workspace
+.metadata/
+RemoteSystemsTempFiles/
+Servers/
+.project
+.classpath
+.settings/
+bin/
+
+# --- IntelliJ / VS Code (opcional)
+.idea/
+*.iml
+.vscode/
+
+# --- SO / otros
+.DS_Store
+Thumbs.db
